@@ -185,7 +185,9 @@ zoom-monitor/
 ```
 
 ---
-
+## OJO ! IMPORTANTE 
+en caso de cerrar la terminal ejecutandose del ngrok abrir una terminal nueva y ejecutar el siguiente comando:  ngrok http 8090
+con eso les dara un link nuevo del sistema
 ## 🔧 Configuración
 
 ### Base de Datos
